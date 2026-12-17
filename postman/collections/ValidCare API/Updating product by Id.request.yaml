@@ -1,0 +1,18 @@
+$kind: http-request
+description: ""
+url: http://localhost:8080/api/v1/products/10
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \  \"sku\": \"VC-SERUM-001\",\r
+
+    \  \"name\": \"Vitamin C 20% Advanced Glow Serum\",\r
+
+    \  \"brandName\": \"ValidCare Labs\",\r
+
+    \  \"shelfLifeDays\": 400\r
+
+    }"
+order: 5000
